@@ -1,0 +1,19 @@
+{
+	"compilerOptions": {
+		"outDir": "./dist/",
+		"noImplicitAny": true, // чтобы ts ругался на неуказанный тип
+		"module": "esnext",
+		"target": "es5", // в эту спецификацию компилируем
+		"jsx": "react-jsx",
+		"allowJs": true, // чтобы обрабатывать еще и js-файлы
+		"moduleResolution": "node",
+		"baseUrl": ".",
+		"esModuleInterop": true, // для обычного импорта/экспорта (не commonjs)
+		"allowSyntheticDefaultImports": true // чтобы не импортировать все со звездочкой (as *)
+	},
+	"ts-node": {
+		"compilerOptions": {
+			"module": "CommonJS"
+		}
+	}
+}
