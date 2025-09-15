@@ -1,5 +1,5 @@
 import { NavLink, Outlet } from 'react-router';
-import { useTheme } from '../theme/useTheme';
+import { useTheme } from 'shared/lib/theme';
 
 export const Layout = () => {
 	const { theme, toggleTheme } = useTheme();
