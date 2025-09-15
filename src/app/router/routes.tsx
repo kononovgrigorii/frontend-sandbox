@@ -1,9 +1,9 @@
+import { AboutPage } from 'pages/about';
+import { MainPage } from 'pages/main';
 import { Suspense } from 'react';
 import { createBrowserRouter } from 'react-router';
-import { Layout } from './layout/Layout';
-import { AboutPageAsync } from './pages/about/AboutPage.async';
-import { MainPageAsync } from './pages/main/MainPage.async';
-import { ThemeProvider } from './theme/ThemeProvider';
+import { ThemeProvider } from 'shared/lib/theme';
+import { Layout } from 'widgets/layout';
 
 export const router = createBrowserRouter([
 	{
@@ -18,7 +18,7 @@ export const router = createBrowserRouter([
 				index: true,
 				element: (
 					<Suspense fallback={<div>Loading...</div>}>
-						<MainPageAsync />
+						<MainPage />
 					</Suspense>
 				),
 			},
@@ -26,7 +26,7 @@ export const router = createBrowserRouter([
 				path: '/about',
 				element: (
 					<Suspense fallback={<div>Loading...</div>}>
-						<AboutPageAsync />
+						<AboutPage />
 					</Suspense>
 				),
 			},

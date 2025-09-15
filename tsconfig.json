@@ -8,6 +8,9 @@
 		"allowJs": true, // чтобы обрабатывать еще и js-файлы
 		"moduleResolution": "node",
 		"baseUrl": ".",
+		"paths": {
+			"*": ["./src/*"]
+		},
 		"esModuleInterop": true, // для обычного импорта/экспорта (не commonjs)
 		"allowSyntheticDefaultImports": true // чтобы не импортировать все со звездочкой (as *)
 	},
